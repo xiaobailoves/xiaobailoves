@@ -19,12 +19,11 @@
 | --- | --- |
 | **[astrbot_plugin_tieba](https://github.com/xiaobailoves/astrbot_plugin_tieba)** | 百度贴吧助手：每日自动签到全部关注的贴吧 + 吧主考核自动保活，低调用、不刷屏 |
 | **[astrbot_plugin_time_machine](https://github.com/xiaobailoves/astrbot_plugin_time_machine)** | 在聊天里直接发博客「时光机」说说，支持文字、图片和多条图文混排（配合 Handsome 主题使用） |
-| **[嵌字指南](https://github.com/xiaobailoves/Qian-Zi-Zhi-nan)** | 写给想为芳文社作品出力的同好的入门指南：基础 / 入门 / 进阶 / 常见错误 |
 
 ## 🤝 参与贡献
 
 - **[RSSHub](https://github.com/DIYgod/RSSHub)** —— 新增 `comic-fuz`、`comic-walker` 路由，并补全了 `comic-walker` 话数页的雷达规则
-- **[PS-Script](https://github.com/LabelPlus/PS-Script)** —— LabelPlus 的 Photoshop 嵌字脚本，修过 bug、加过功能
+- **[PS-Script](https://github.com/LabelPlus/PS-Script)** —— LabelPlus 的 Photoshop 嵌字脚本，修 bug、加过功能
 
 ## 🧰 常用工具
 
