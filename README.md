@@ -4,7 +4,7 @@
 
 长期坐落在珠三角的学生，自学者，做的不好也请多多指教，老实听劝。
 
-🏕️ 摇曳露营厨 ｜ 📍 广东 ｜ 📝 博客：[www.yurucamp.cn](https://www.yurucamp.cn)
+🏕️ 摇曳露营厨 ｜ 📍 广东 ｜ 📝 博客：[www.yurucamp.cn](https://www.yurucamp.cn) ｜ 📺 Bilibili：[Yuru志摩志摩志摩凛](https://space.bilibili.com/433726684)
 
 ## 🧩 关于我
 
@@ -44,5 +44,6 @@
 
 - 博客：[www.yurucamp.cn](https://www.yurucamp.cn)
 - GitHub：[@xiaobailoves](https://github.com/xiaobailoves)
+- Bilibili：[Yuru志摩志摩志摩凛](https://space.bilibili.com/433726684)
 
 <p align="center"><sub>很高兴认识你，欢迎来我的博客坐坐 🏕️</sub></p>
